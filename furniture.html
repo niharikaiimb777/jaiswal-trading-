@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html lang="en" data-title="fu.title" data-desc="fu.desc">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#F8F5EF">
+  <meta name="description" content="Beds, Sagwan and cover sofas, iron almirahs, chairs, mattresses, tables and steel boxes at Jaiswal Trading, Tanda — with starting prices and trusted brands.">
+  <title>Furniture & Brands | Jaiswal Trading</title>
+  <link rel="icon" type="image/png" sizes="64x64" href="assets/logo/favicon-64.png">
+  <link rel="apple-touch-icon" href="assets/logo/favicon-192.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Anek+Devanagari:wght@400;500;600&family=DM+Sans:wght@400;500;600;700&family=Lora:wght@500;600;700&family=Mukta:wght@400;500;600;700&family=Tiro+Devanagari+Hindi:ital@0;1&family=Yatra+One&display=swap" rel="stylesheet">
+  <script>document.documentElement.classList.add("js");</script>
+  <link rel="stylesheet" href="css/style.css">
+  <script>
+    // If the stylesheet is missing, the ZIP was probably opened without extracting it. Say so clearly.
+    window.addEventListener('load', function () {
+      var loaded = getComputedStyle(document.documentElement).getPropertyValue('--walnut').trim();
+      if (loaded) return;
+      var note = document.createElement('div');
+      note.style.cssText = 'position:fixed;inset:0;z-index:99999;background:#F8F5EF;color:#422C24;font:18px/1.7 Arial,sans-serif;padding:7vw;overflow:auto';
+      note.innerHTML = '<h1 style="font:700 28px Georgia,serif;margin:0 0 14px">Please extract the ZIP folder first</h1>' +
+        '<p>This website needs its <b>css</b>, <b>js</b> and <b>assets</b> folders next to the page. Right-click the ZIP file, choose <b>Extract All</b>, then open <b>index.html</b> from the extracted folder.</p>' +
+        '<p lang="hi">कृपया पहले पूरी ZIP फ़ाइल को Extract करें (राइट-क्लिक करके Extract All चुनें), फिर Extract किए हुए फ़ोल्डर से index.html खोलें।</p>';
+      document.body.appendChild(note);
+    });
+  </script>
+</head>
+<body class="page-furniture">
+  <a class="skip-link" href="#main"><span data-i18n="skip">Skip to content</span></a>
+  <div class="announce"><span data-i18n="ann">A local furniture showroom built around quality, fair prices & personal service</span></div>
+
+  <header class="site-header" id="siteHeader">
+    <div class="container header-row">
+      <a class="brand" href="index.html" aria-label="Jaiswal Trading home" data-i18n-attr="aria-label:brand.aria">
+        <img src="assets/logo/jaiswal-logo.png" width="800" height="544" alt=""  class="brand-logo" fetchpriority="high">
+        <span class="brand-text">
+          <span class="brand-name" data-i18n="brand.name">JAISWAL TRADING</span>
+          <span class="brand-note" data-i18n="brand.note">Furniture & Home Essentials</span>
+        </span>
+      </a>
+
+      <nav class="main-nav" id="mainNav" aria-label="Main navigation" data-i18n-attr="aria-label:nav.aria">
+        <a href="index.html"><span data-i18n="nav.home">Home</span></a>
+        <a href="furniture.html" aria-current="page"><span data-i18n="nav.furniture">Furniture & Brands</span></a>
+        <a href="founder.html"><span data-i18n="nav.legacy">Our Legacy</span></a>
+        <a href="contact.html"><span data-i18n="nav.contact">Visit & Call</span></a>
+      </nav>
+
+      <div class="header-tools">
+        <div class="lang-switch" role="group" aria-label="Choose language" data-i18n-attr="aria-label:lang.aria">
+          <button type="button" class="lang-opt" data-lang="en" lang="en">EN</button>
+          <button type="button" class="lang-opt" data-lang="hi" lang="hi">हिन्दी</button>
+        </div>
+        <a class="btn btn-primary btn-sm header-call" href="tel:9936323854"><span class="icon i-phone" aria-hidden="true"></span><span data-i18n="call.nav">Call: 9936323854</span></a>
+        <button class="menu-btn" id="menuBtn" type="button" aria-expanded="false" aria-controls="mainNav" aria-label="Open menu" data-i18n-attr="aria-label:menu.open"><span></span><span></span></button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+
+    <section class="page-hero">
+      <div class="container">
+        <p class="eyebrow" data-i18n="fu.eyebrow">Complete Showroom Range & Trusted Brands</p>
+        <h1 data-i18n="fu.h1">Our Furniture Collection & Brands</h1>
+        <p class="lead" data-i18n="fu.intro">Browse everything we carry—from heavy wedding beds, Sagwan sofas, and iron almirahs to branded mattresses, office chairs, and steel boxes. Filter by category below, check starting prices, and call us directly for exact models or custom designs.</p>
+        <div class="filter-box reveal">
+          <div class="chip-row" role="group" aria-label="Filter by category" data-i18n-attr="aria-label:fu.filters">
+            <button type="button" class="chip is-active" data-filter="all" aria-pressed="true"><span data-i18n="fl.all">All</span></button>
+            <button type="button" class="chip" data-filter="beds" aria-pressed="false"><span data-i18n="fl.beds">Beds</span></button>
+            <button type="button" class="chip" data-filter="sofas" aria-pressed="false"><span data-i18n="fl.sofas">Sofas</span></button>
+            <button type="button" class="chip" data-filter="almirahs" aria-pressed="false"><span data-i18n="fl.almirahs">Almirahs</span></button>
+            <button type="button" class="chip" data-filter="chairs" aria-pressed="false"><span data-i18n="fl.chairs">Chairs & Benches</span></button>
+            <button type="button" class="chip" data-filter="mattresses" aria-pressed="false"><span data-i18n="fl.mattresses">Mattresses</span></button>
+            <button type="button" class="chip" data-filter="tables-boxes" aria-pressed="false"><span data-i18n="fl.tables-boxes">Tables & Boxes</span></button>
+          </div>
+          <p class="note" data-i18n="fu.note">Note: All prices listed here are starting prices. Final rates depend on design, wood/material choice, and finish—visit our Chintaura Chauraha showroom to inspect pieces in person and discuss the best deal.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="catalog" id="catalog">
+      <div class="container product-grid">
+        <article class="product-card reveal" data-category="beds">
+          <div class="product-media"><img src="assets/beds/double-bed.jpg" width="735" height="718" alt="A wooden double bed with warm bedside lamps" data-i18n-attr="alt:alt.bed" style="object-position:center 60%" loading="lazy" decoding="async"><img class="extra" src="assets/beds/bed-lifestyle.jpg" width="736" height="1104" alt="A wooden bed with a padded headboard and bedside tables" data-i18n-attr="alt:alt.bedlife" style="object-position:center 55%" loading="lazy" decoding="async"></div>
+          <div class="product-body">
+            <div class="product-head"><h2 data-i18n="p1.h">Beds — Built for Daily Strength & Comfort</h2><span class="price-tag" data-i18n="p1.p">Starting ₹16,000</span></div>
+            <p class="product-tags" data-i18n="p1.tags">Available in: Single Bed • Double Bed • Hydraulic Storage Bed • Steel Bed • Ply Bed</p>
+            <p class="product-desc" data-i18n="p1.d">Whether you are setting up a new bedroom, buying a centerpiece bed for a wedding, or looking for easy-lift hydraulic storage, we build and stock beds made to hold up for years without creaking or sagging. Want a specific headboard look or finish? Ask us about custom-made designs.</p>
+            <div class="btn-row">
+              <a class="btn btn-primary btn-sm" href="tel:9936323854"><span class="icon i-phone" aria-hidden="true"></span><span data-i18n="p1.b">Call About Beds: 9936323854</span></a>
+              <a class="btn btn-ghost btn-sm" href="https://wa.me/919936323854" target="_blank" rel="noopener"><span class="icon i-wa" aria-hidden="true"></span><span data-i18n="fu.wa">Ask on WhatsApp</span></a>
+            </div>
+          </div>
+        </article>
+        <article class="product-card reveal" data-category="sofas">
+          <div class="product-media has-alt" tabindex="0" role="button" aria-label="Hover or tap for another view" data-i18n-attr="aria-label:fu.hover"><img src="assets/sofas/sagwan-sofa.jpg" width="848" height="640" alt="A Sagwan wood sofa with carved arms and a cushioned seat" data-i18n-attr="alt:alt.sagwan" class="main" style="object-position:center" loading="lazy" decoding="async"><img src="assets/sofas/cover-sofa.jpg" width="736" height="658" alt="A cushioned cover sofa in a soft beige fabric" data-i18n-attr="alt:p2.alt2" class="alt" style="object-position:center" loading="lazy" decoding="async"><img class="extra" src="assets/sofas/cover-sofa-lifestyle.jpg" width="736" height="869" alt="A green L-shaped cover sofa in a living room" data-i18n-attr="alt:alt.coverlife" style="object-position:center" loading="lazy" decoding="async"><span class="media-hint" data-i18n="fu.hover">Hover or tap for another view</span></div>
+          <div class="product-body">
+            <div class="product-head"><h2 data-i18n="p2.h">Sofas — Classic Sagwan Wood & Plush Cover Sets</h2><span class="price-tag" data-i18n="p2.p">Starting ₹14,000</span></div>
+            <p class="product-tags" data-i18n="p2.tags">Available in: Sagwan (Teak) Wood Sofa • Full Cover Sofa • Custom Designs</p>
+            <p class="product-desc" data-i18n="p2.d">Your drawing room is where guests sit first. Choose from solid Sagwan (Teak) wood sofas known for timeless strength and polish, or cushioned cover sofas with comfortable seating and neat fabric finishes. Visit the showroom to sit, test the foam comfort, and pick a design that matches your home or wedding gift list.</p>
+            <div class="btn-row">
+              <a class="btn btn-primary btn-sm" href="tel:9936323854"><span class="icon i-phone" aria-hidden="true"></span><span data-i18n="p2.b">Call About Sofas: 9936323854</span></a>
+              <a class="btn btn-ghost btn-sm" href="https://wa.me/919936323854" target="_blank" rel="noopener"><span class="icon i-wa" aria-hidden="true"></span><span data-i18n="fu.wa">Ask on WhatsApp</span></a>
+            </div>
+          </div>
+        </article>
+        <article class="product-card reveal" data-category="almirahs">
+          <div class="product-media"><img src="assets/almirahs/almirah.jpg" width="670" height="894" alt="A two-door iron almirah with a steel handle and lock" data-i18n-attr="alt:alt.almirah" style="object-position:center 40%" loading="lazy" decoding="async"></div>
+          <div class="product-body">
+            <div class="product-head"><h2 data-i18n="p3.h">Iron Almirahs — Heavy-Duty Storage That Lasts Generations</h2><span class="price-tag" data-i18n="p3.p">Golden & Triveni available</span></div>
+            <p class="product-tags" data-i18n="p3.tags">Trusted Brands: Golden Almirah • Triveni Almirah • Home & Wedding Wardrobe Models</p>
+            <p class="product-desc" data-i18n="p3.d">A good iron almirah is a must in every household and wedding set. We stock iron almirahs from well-known names like Golden and Triveni, with strong locks, smooth doors, and spacious shelving to keep clothes, valuables, and household essentials organised.</p>
+            <div class="btn-row">
+              <a class="btn btn-primary btn-sm" href="tel:9936323854"><span class="icon i-phone" aria-hidden="true"></span><span data-i18n="p3.b">Call About Almirahs: 9936323854</span></a>
+              <a class="btn btn-ghost btn-sm" href="https://wa.me/919936323854" target="_blank" rel="noopener"><span class="icon i-wa" aria-hidden="true"></span><span data-i18n="fu.wa">Ask on WhatsApp</span></a>
+            </div>
+          </div>
+        </article>
+        <article class="product-card reveal" data-category="chairs">
+          <div class="product-media has-alt" tabindex="0" role="button" aria-label="Hover or tap for another view" data-i18n-attr="aria-label:fu.hover"><img src="assets/chairs/office-chair.jpg" width="768" height="1376" alt="A black leather high-back office chair on a revolving steel base" data-i18n-attr="alt:alt.officechair" class="main" style="object-position:center 60%" loading="lazy" decoding="async"><img src="assets/chairs/pvc-chair.jpg" width="736" height="1104" alt="A dark woven-look PVC chair in a sunny courtyard" data-i18n-attr="alt:alt.pvc" class="alt" style="object-position:center 55%" loading="lazy" decoding="async"><img class="extra" src="assets/chairs/office-chairs.jpg" width="736" height="560" alt="Leather office chairs in front of a wooden desk" data-i18n-attr="alt:alt.chairs" style="object-position:center" loading="lazy" decoding="async"><span class="media-hint" data-i18n="fu.hover">Hover or tap for another view</span></div>
+          <div class="product-body">
+            <div class="product-head"><h2 data-i18n="p4.h">Chairs & Benches — For Homes, Offices, Clinics & Events</h2><span class="price-tag" data-i18n="p4.p">PVC ₹450 • Steel ₹1,000+</span></div>
+            <p class="product-tags" data-i18n="p4.tags">PVC Chairs (A1, Diamond, Supreme) • Steel Chairs (Elva, Comfort) • Office Chairs • Hospital / Steel Benches</p>
+            <p class="product-desc" data-i18n="p4.d">From sturdy everyday PVC chairs by A1, Diamond, and Supreme to durable steel chairs by Elva and Comfort, we have seating for different needs. Need revolving/work chairs for an office or multi-seater steel benches for a hospital, clinic, or waiting area? Ask us about single pieces and bulk requirements.</p>
+            <div class="btn-row">
+              <a class="btn btn-primary btn-sm" href="tel:9936323854"><span class="icon i-phone" aria-hidden="true"></span><span data-i18n="p4.b">Call About Chairs: 9936323854</span></a>
+              <a class="btn btn-ghost btn-sm" href="https://wa.me/919936323854" target="_blank" rel="noopener"><span class="icon i-wa" aria-hidden="true"></span><span data-i18n="fu.wa">Ask on WhatsApp</span></a>
+            </div>
+          </div>
+        </article>
+        <article class="product-card reveal" data-category="mattresses">
+          <div class="product-media has-alt" tabindex="0" role="button" aria-label="Hover or tap for another view" data-i18n-attr="aria-label:fu.hover"><img class="main" src="assets/mattresses/mattress.jpg" width="736" height="1075" alt="A quilted mattress with a blue border" data-i18n-attr="alt:alt.mattress" style="object-position:center 55%" loading="lazy" decoding="async"><img src="assets/mattresses/mattress-touch.jpg" width="736" height="1103" alt="A hand pressing the quilted top of a mattress to feel its firmness" data-i18n-attr="alt:alt.touch" class="alt" style="object-position:center 45%" loading="lazy" decoding="async"><span class="media-hint" data-i18n="fu.hover">Hover or tap for another view</span></div>
+          <div class="product-body">
+            <div class="product-head"><h2 data-i18n="p5.h">Mattresses — Everyday Value & Leading Comfort Brands</h2><span class="price-tag" data-i18n="p5.p">Value pair ₹2,500 • Branded ₹7,000</span></div>
+            <p class="product-tags" data-i18n="p5.tags">Brands: Kurlon • Sleepwell • Soft Night • Everyday Value Pairs</p>
+            <p class="product-desc" data-i18n="p5.d">Good sleep starts with the right mattress. Choose budget-friendly mattress pairs starting at ₹2,500, or explore branded pairs from Kurlon, Sleepwell, and Soft Night starting at ₹7,000—ask us about available sizes and comfort options for everyday use or wedding bed sets.</p>
+            <div class="btn-row">
+              <a class="btn btn-primary btn-sm" href="tel:9936323854"><span class="icon i-phone" aria-hidden="true"></span><span data-i18n="p5.b">Call About Mattresses: 9936323854</span></a>
+              <a class="btn btn-ghost btn-sm" href="https://wa.me/919936323854" target="_blank" rel="noopener"><span class="icon i-wa" aria-hidden="true"></span><span data-i18n="fu.wa">Ask on WhatsApp</span></a>
+            </div>
+          </div>
+        </article>
+        <article class="product-card reveal" data-category="tables-boxes">
+          <div class="product-media is-split"><img src="assets/tables/office-table.jpg" width="768" height="560" alt="A wooden office table with drawers and a keyboard tray" data-i18n-attr="alt:alt.table" style="object-position:center" loading="lazy" decoding="async"><img src="assets/tables/steel-box.jpg" width="800" height="720" alt="An open galvanised steel storage box with handles" data-i18n-attr="alt:alt.box" style="object-position:center" loading="lazy" decoding="async"><img class="extra" src="assets/tables/desk-lifestyle.jpg" width="736" height="1308" alt="A wooden desk with drawers and a keyboard tray in a bright room" data-i18n-attr="alt:alt.desklife" style="object-position:center 60%" loading="lazy" decoding="async"></div>
+          <div class="product-body">
+            <div class="product-head"><h2 data-i18n="p6.h">Tables & Steel Storage Boxes — Practical Everyday Utility</h2><span class="price-tag" data-i18n="p6.p">Tables from ₹400</span></div>
+            <p class="product-tags" data-i18n="p6.tags">Study & Utility Tables • Center & Office Tables • Heavy-Duty Steel Storage Boxes (Baksa)</p>
+            <p class="product-desc" data-i18n="p6.d">Pick up handy tables starting at ₹400 for students, shops, offices, or home use—alongside steel storage boxes (baksa) for household storage and wedding gifting. Call us to check available sizes, designs and current options.</p>
+            <div class="btn-row">
+              <a class="btn btn-primary btn-sm" href="tel:9936323854"><span class="icon i-phone" aria-hidden="true"></span><span data-i18n="p6.b">Call About Tables & Boxes: 9936323854</span></a>
+              <a class="btn btn-ghost btn-sm" href="https://wa.me/919936323854" target="_blank" rel="noopener"><span class="icon i-wa" aria-hidden="true"></span><span data-i18n="fu.wa">Ask on WhatsApp</span></a>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- CRAFT DUO: two clips beside a short note -->
+    <section class="section section-soft craft-duo">
+      <div class="container craft-duo-grid">
+        <div class="craft-duo-copy reveal">
+          <p class="eyebrow" data-i18n="rl.eyebrow">A look at the craft</p>
+          <h2 data-i18n="cd.h2">From Raw Wood to Finished Furniture</h2>
+          <p data-i18n="cd.p">Frames are cut, joined, sanded and fitted before any fabric or polish goes on. Hover over a clip, or tap it, to see the work up close.</p>
+        </div>
+        <ul class="reel-row">
+        <li>
+          <button type="button" class="reel-card reveal" data-reel>
+            <video muted loop playsinline preload="none" poster="assets/video/craft-bench.jpg"><source src="assets/video/craft-bench.mp4" type="video/mp4"></video>
+            <span class="reel-num" aria-hidden="true">01</span>
+            <span class="reel-text"><strong data-i18n="rl.c4">Fitting &amp; planing</strong><small data-i18n="rl.c4s">Drawer channels and smooth edges</small></span>
+            <span class="reel-play" aria-hidden="true"></span>
+          </button>
+        </li>
+        <li>
+          <button type="button" class="reel-card reveal" data-reel>
+            <video muted loop playsinline preload="none" poster="assets/video/craft-cloth.jpg"><source src="assets/video/craft-cloth.mp4" type="video/mp4"></video>
+            <span class="reel-num" aria-hidden="true">02</span>
+            <span class="reel-text"><strong data-i18n="rl.c5">Cutting the fabric</strong><small data-i18n="rl.c5s">Cloth is measured and cut by hand</small></span>
+            <span class="reel-play" aria-hidden="true"></span>
+          </button>
+        </li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="section brands-section">
+      <div class="container">
+        <div class="section-head is-center  reveal">
+          <p class="eyebrow" data-i18n="br.eyebrow">Recognizable Names You Already Trust</p>
+          <h2 data-i18n="br.h2">Popular Brands Available Right Here in Tanda</h2>
+          <p class="section-intro" data-i18n="br.p">You don’t need to travel out of town to get branded mattresses, iron almirahs, and chairs—we bring these options straight to Chintaura Chauraha.</p>
+        </div>
+      </div>
+      <div class="marquee" aria-hidden="true"><div class="marquee-track"><span>Kurlon</span><span>Sleepwell</span><span>Soft Night</span><span>Golden</span><span>Triveni</span><span>A1</span><span>Diamond</span><span>Supreme</span><span>Elva</span><span>Comfort</span><span>Kurlon</span><span>Sleepwell</span><span>Soft Night</span><span>Golden</span><span>Triveni</span><span>A1</span><span>Diamond</span><span>Supreme</span><span>Elva</span><span>Comfort</span></div></div>
+      <div class="container">
+        <div class="brand-grid">
+          <div class="brand-group"><h3 data-i18n="br.g1">Mattresses</h3><p>Kurlon<br>Sleepwell<br>Soft Night</p></div>
+          <div class="brand-group"><h3 data-i18n="br.g2">Iron Almirahs</h3><p><span data-i18n="br.golden">Golden Almirah</span><br><span data-i18n="br.triveni">Triveni Almirah</span></p></div>
+          <div class="brand-group"><h3 data-i18n="br.g3">PVC Chairs</h3><p>A1<br>Diamond<br>Supreme</p></div>
+          <div class="brand-group"><h3 data-i18n="br.g4">Steel Chairs</h3><p>Elva<br>Comfort</p></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section delivery-section">
+      <div class="container">
+        <div class="delivery-panel reveal">
+          <div class="delivery-copy">
+            <p class="eyebrow" data-i18n="dl.eyebrow">Made to Your Preference & Delivered Safely</p>
+            <h2 data-i18n="dl.h2">Want a Custom Design? Plus Enjoy Free Delivery Within 20 km</h2>
+            <p data-i18n="dl.p">Have a specific bed or sofa design in mind? Tell us what look you want and we’ll help arrange a custom-made design to match your preference. Once your order is ready, we deliver safely to your doorstep free of charge anywhere within 20 km of our Tanda showroom.</p>
+            <div class="btn-row">
+              <a class="btn btn-gold" href="tel:9936323854"><span class="icon i-phone" aria-hidden="true"></span><span data-i18n="dl.b1">Call to Discuss Custom Design: 9936323854</span></a>
+              <a class="btn btn-outline-light" href="contact.html"><span class="icon i-pin" aria-hidden="true"></span><span data-i18n="dl.b2">Visit Showroom at Chintaura Chauraha</span></a>
+            </div>
+          </div>
+          <div class="delivery-video">
+            <video class="lazy-video" muted loop playsinline preload="none" poster="assets/video/making-poster.jpg" aria-label="Furniture being made by hand in a workshop" data-i18n-attr="aria-label:dl.vid">
+              <source src="assets/video/making.mp4" type="video/mp4">
+            </video>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <!-- big repeating name (idea from the Elara footer); script.js repeats the span -->
+    <div class="name-marquee" aria-hidden="true"><div class="name-marquee-track"><span data-i18n="brand.big">Jaiswal Trading</span></div></div>
+    <div class="container footer-grid">
+      <div class="footer-about">
+        <div class="footer-logo"><img src="assets/logo/jaiswal-logo.png" width="800" height="544" alt="Jaiswal Trading logo" data-i18n-attr="alt:logo.alt" loading="lazy" decoding="async"></div>
+        <p data-i18n="f.about">Quality beds, sofas, iron almirahs, chairs, mattresses, tables and steel boxes in Tanda, Ambedkar Nagar. Custom designs and free delivery within 20 km.</p>
+      </div>
+      <div>
+        <h3 data-i18n="f.links">Quick Links</h3>
+        <ul class="footer-links">
+          <li><a href="index.html"><span data-i18n="nav.home">Home</span></a></li>
+          <li><a href="furniture.html"><span data-i18n="nav.furniture">Furniture & Brands</span></a></li>
+          <li><a href="founder.html"><span data-i18n="nav.legacy">Our Legacy</span></a></li>
+          <li><a href="contact.html"><span data-i18n="nav.contact">Visit & Call</span></a></li>
+        </ul>
+      </div>
+      <div>
+        <h3 data-i18n="f.visit">Visit or Call Us</h3>
+        <address><span data-i18n="f.addr">Chintaura Chauraha, Near TNPG Degree College, Tanda, Ambedkar Nagar, Uttar Pradesh</span></address>
+        <p><a href="tel:9936323854">9936323854</a> · <a href="https://wa.me/919936323854" target="_blank" rel="noopener"><span data-i18n="wa">WhatsApp</span></a></p>
+        <p><a href="https://www.google.com/maps/search/?api=1&query=Jaiswal+Trading+Chintaura+Chauraha+Near+TNPG+Degree+College+Tanda+Ambedkar+Nagar+Uttar+Pradesh" target="_blank" rel="noopener"><span data-i18n="f.maps">Open in Google Maps →</span></a></p>
+        <p data-i18n="f.delivery">Free delivery within 20 km.</p>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <span data-i18n="f.led">Led by Mr. Ritesh Jaiswal · Associated with RK Agriculture (30+ years) & Jaiswal Bag House</span>
+      <span>© <span id="year">2026</span> <span data-i18n="f.rights">Jaiswal Trading. All rights reserved.</span></span>
+    </div>
+  </footer>
+
+  <nav class="call-bar" aria-label="Quick actions" data-i18n-attr="aria-label:bar.aria">
+    <a class="btn btn-primary" href="tel:9936323854"><span class="icon i-phone" aria-hidden="true"></span><span data-i18n="call.now">Call Now</span></a>
+    <a class="btn btn-wa" href="https://wa.me/919936323854" target="_blank" rel="noopener"><span class="icon i-wa" aria-hidden="true"></span><span data-i18n="wa">WhatsApp</span></a>
+    <a class="btn btn-ghost" href="https://www.google.com/maps/search/?api=1&query=Jaiswal+Trading+Chintaura+Chauraha+Near+TNPG+Degree+College+Tanda+Ambedkar+Nagar+Uttar+Pradesh" target="_blank" rel="noopener"><span class="icon i-pin" aria-hidden="true"></span><span data-i18n="dir">Directions</span></a>
+  </nav>
+
+  <script src="js/i18n.js"></script>
+  <script src="js/script.js"></script>
+</body>
+</html>
